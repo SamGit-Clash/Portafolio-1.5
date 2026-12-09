@@ -884,50 +884,51 @@
 
     </footer>
 
-    <!-- PLUGIN DE MÚSICA: reproductor de audio flotante (HTML5 Audio) -->
-    <aside class="music-player" id="musicPlayer" aria-label="Reproductor de música de fondo">
+ <!-- Reproductor flotante -->
+<aside class="music-player" id="musicPlayer" aria-label="Reproductor de música de fondo">
+    <audio id="bgAudio" loop preload="metadata">
+        <source src="./audio/musica-ambiental.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
 
-        <audio id="bgAudio" loop preload="none">
-            <source src="audio/musica-ambiental.mp3" type="audio/mpeg">
-            Tu navegador no soporta el elemento de audio.
-        </audio>
+    <button
+        id="musicToggle"
+        class="music-btn"
+        type="button"
+        aria-label="Reproducir música"
+        aria-pressed="false"
+    >
+        <i class="fas fa-play" id="musicIcon" aria-hidden="true"></i>
+    </button>
 
-        <button
-            id="musicToggle"
-            class="music-btn"
-            type="button"
-            aria-label="Reproducir música de fondo"
-            aria-pressed="false"
-            title="Reproducir música"
-        >
-            <i class="fas fa-play" id="musicIcon" aria-hidden="true"></i>
-        </button>
+    <div class="music-info">
+        <span class="music-title">Música ambiental</span>
+        <span class="music-state" id="musicState">Pausada</span>
+    </div>
 
-        <div class="music-info">
-            <span class="music-title">Música ambiental</span>
-            <span class="music-state" id="musicState">Pausada</span>
-        </div>
+    <label for="musicVolume" class="visually-hidden">
+        Volumen de la música
+    </label>
 
-        <label class="visually-hidden" for="musicVolume">Volumen de la música</label>
-        <i class="fas fa-volume-low music-vol-icon" aria-hidden="true"></i>
-        <input
-            type="range"
-            id="musicVolume"
-            class="music-volume"
-            min="0"
-            max="1"
-            step="0.05"
-            value="0.4"
-        >
+    <i class="fas fa-volume-low music-vol-icon" aria-hidden="true"></i>
 
-    </aside>
+    <input
+        type="range"
+        id="musicVolume"
+        class="music-volume"
+        min="0"
+        max="1"
+        step="0.05"
+        value="0.4"
+    >
+</aside>
 
-    <!-- BOOTSTRAP JAVASCRIPT BUNDLE -->
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"
-    ></script>
+<!-- Bootstrap JavaScript -->
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+></script>
 
 </body>
 </html>
